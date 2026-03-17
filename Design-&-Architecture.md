@@ -1,3 +1,5 @@
+## Design
+
 ### Global design
 
 AssoCORE is built around a **modular architecture**, allowing:
@@ -13,9 +15,9 @@ AssoCORE is built around a **modular architecture**, allowing:
 - Data sovereignty and protection
 - Long-term maintainability
 
+
+---
+
 ## Architecture
 
 > Work in progress
-
-
----
