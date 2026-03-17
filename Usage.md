@@ -45,15 +45,9 @@ For step-by-step control:
 
 **📖 [Complete Testing Guide](docs/src/content/docs/guides/how-to/testing-deployment.mdx)**
 
+Please check [TroubleShooting](https://github.com/AssoCORE/AssoCORE/wiki/Troubleshooting-&-FAQ) if you have an unexpected error.
+
 ---
-
-### Troubleshooting
-
-Common issues and fixes:
-
-- **kubectl connection errors:** [docs/KUBECTL_CONNECTION_FIX.md](docs/KUBECTL_CONNECTION_FIX.md)
-- **All deployment issues:** [docs/COMMON_ISSUES.md](docs/COMMON_ISSUES.md)
-- **Recent issues:** [docs/NEW_ISSUES_MARCH_2026.md](docs/NEW_ISSUES_MARCH_2026.md)
 
 ### Cleanup
 
