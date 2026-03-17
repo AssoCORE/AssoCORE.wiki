@@ -80,3 +80,7 @@
 | :---------------------------- | :----- | :---------------- | :---------------------------------- |
 | /apps/notes/                  | GET    | -                 | Get all notes                       |
 | /apps/notes/{note_id}         | GET    | note_id (path)    | Get specific note                   |
+
+# Response
+
+As of now, every root returns 200.
