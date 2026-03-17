@@ -9,4 +9,4 @@ Common issues and fixes:
 
 ## FAQ
 
-whe have not yet set an FAQ system, however you can contact our team if you have any questions.
+we have not yet set an FAQ system, however you can contact our team if you have any questions.
