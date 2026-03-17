@@ -1,4 +1,4 @@
-To ensure efficient collaboration and steady progress, the team holds a weekly meeting every Saterday. During this meeting, we:
+To ensure efficient collaboration and steady progress, the team holds a weekly meeting every Saturday. During this meeting, we:
 
 - Review the overall progress of the project  
 - Share a brief “mood check” to understand each member’s state and workload  
