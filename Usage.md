@@ -16,7 +16,7 @@ The script will:
 **Time:** ~5-10 minutes  
 **Difficulty:** Beginner-friendly
 
-**📖 [Complete One-Command Deployment Guide](docs/ONE_COMMAND_DEPLOYMENT.md)**
+**📖 [Complete One-Command Deployment Guide](https://github.com/AssoCORE/AssoCORE/blob/main/docs/ONE_COMMAND_DEPLOYMENT.md)**
 
 ---
 
@@ -43,7 +43,7 @@ For step-by-step control:
    ./k8s/deploy-apps.sh
    ```
 
-**📖 [Complete Testing Guide](docs/src/content/docs/guides/how-to/testing-deployment.mdx)**
+**📖 [Complete Testing Guide](https://github.com/AssoCORE/AssoCORE/blob/main/docs/src/content/docs/guides/how-to/testing-deployment.mdx)**
 
 Please check [TroubleShooting](https://github.com/AssoCORE/AssoCORE/wiki/Troubleshooting-&-FAQ) if you have an unexpected error.
 
