@@ -7,6 +7,6 @@ Common issues and fixes:
 - **Recent issues:** [docs/NEW_ISSUES_MARCH_2026.md](https://github.com/AssoCORE/AssoCORE/blob/main/docs/NEW_ISSUES_MARCH_2026.md)
 
 
-## FAQ
+## Q&A
 
-we have not yet set an FAQ system, however you can contact our team if you have any questions.
+we have not yet set a Q&A system, however you can contact our team if you have any questions.
