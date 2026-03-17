@@ -13,14 +13,14 @@ To ensure efficient collaboration and steady progress, the team holds a weekly m
 The team is organized into two main groups:
 
 ### 🎨 Front-end Team
-[Valentin22r](https://github.com/Valentin22r), [Lilianbazantay](https://github.com/Lilianbazantay), [leTLC](https://github.com/leTLC)  
+[Valentin ROQUEJOFRE](https://github.com/Valentin22r), [Lilian BAZANTAY](https://github.com/Lilianbazantay), [Thibaud LE CREURER](https://github.com/leTLC)  
 Responsible for:
 - User interface (UI)
 - User experience (UX)
 - Integration of designs into the application
 
 ### ⚙️ Back-end / DevOps Team
-[ElectronicIV](https://github.com/ElectronicIV), [Touf272](https://github.com/Touf272), [Fenriir42](https://github.com/Fenriir42)  
+[Louis PERSIN](https://github.com/ElectronicIV), [Antoine QUILLET](https://github.com/Touf272), [Julien BREGENT](https://github.com/Fenriir42)  
 Responsible for:
 - Server-side logic
 - Database management
